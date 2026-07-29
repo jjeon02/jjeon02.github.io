@@ -143,7 +143,7 @@ function About() {
       </section>
 
       <section class="button-center-section">
-        <button className="btn-secondary btn-size-lg" onClick={() => window.open(process.env.PUBLIC_URL + '/resume_jueun_jeon.pdf', '_blank')}>
+        <button className="btn-secondary btn-size-lg" onClick={() => window.open(process.env.PUBLIC_URL + '/resume_jueun-jeon.pdf', '_blank')}>
           Download Resume
           <IconDownload />
         </button>

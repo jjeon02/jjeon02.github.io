@@ -19,7 +19,7 @@ function Navbar() {
       <ul className={`nav-links${menuOpen ? ' open' : ''}`}>
         <li><Link to="/home" onClick={() => setMenuOpen(false)}>Home</Link></li>
         <li><Link to="/about" onClick={() => setMenuOpen(false)}>About</Link></li>
-         <li><a href={process.env.PUBLIC_URL + "/resume_jueun_jeon.pdf"} onClick={() => setMenuOpen(false)} target="_blank" rel="noopener noreferrer">
+         <li><a href={process.env.PUBLIC_URL + "/resume_jueun-jeon.pdf"} onClick={() => setMenuOpen(false)} target="_blank" rel="noopener noreferrer">
             Resume
           </a></li>
       </ul>
